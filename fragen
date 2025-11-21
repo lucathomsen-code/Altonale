@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Digitale Überforderung</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Wie digital bist du?</h1>
+  <div id="questions">
+    <div class="question">
+      <label>1. Wie oft bist du online? (1-5)</label>
+      <input type="number" min="1" max="5" id="q1">
+    </div>
+    <div class="question">
+      <label>2. Wie viele Social-Media-Konten hast du? (1-5)</label>
+      <input type="number" min="1" max="5" id="q2">
+    </div>
+    <div class="question">
+      <label>3. Wie sehr lenkt dich dein Handy ab? (1-5)</label>
+      <input type="number" min="1" max="5" id="q3">
+    </div>
+    <div class="question">
+      <label>4. Wie oft checkst du E-Mails pro Tag? (1-5)</label>
+      <input type="number" min="1" max="5" id="q4">
+    </div>
+    <div class="question">
+      <label>5. Wie viel Zeit verbringst du online? (1-5)</label>
+      <input type="number" min="1" max="5" id="q5">
+    </div>
+    <button id="submit">Animation anzeigen</button>
+  </div>
+
+  <video id="animation" width="800" height="600" controls style="display:none"></video>
+
+  <script src="script.js"></script>
+</body>
+</html>
